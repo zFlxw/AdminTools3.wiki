@@ -18,7 +18,7 @@
 
 
 
-![alt - /admintools](https://s19.directupload.net/images/200226/zizuq694.png)
+![alt - /admintools](https://s19.directupload.net/images/200226/ynujd762.png)
 
 **Argument(s):** (help/version)
 

@@ -1,7 +1,3 @@
-***
-# Commands & Permissions
-***
-
 ![alt - /adminchat](https://s19.directupload.net/images/200226/qtqgurkm.png)
 
 **Argument(s):** [none]

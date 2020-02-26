@@ -118,3 +118,16 @@
 **Alias(es):** /cb
 
 **Description:** With this command you can see all banned players (with no argument after command) or check if a player is banned and get (if so) information about the ban.
+
+![alt - /checkmute](https://s19.directupload.net/images/200226/o7l64mdm.png)
+
+**MySQL:** required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.checkmute (general)
+
+**Alias(es):** /cm
+
+**Description:** With this command you can see all muted players (if there is no argument after the command) or check the mute information of an player (if that player is muted)

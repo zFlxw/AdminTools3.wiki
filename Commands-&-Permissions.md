@@ -131,3 +131,17 @@
 **Alias(es):** /cm
 
 **Description:** With this command you can see all muted players (if there is no argument after the command) or check the mute information of an player (if that player is muted)
+
+![alt - /clearchat](https://s19.directupload.net/images/200226/glf8vqaq.png)
+
+**MySQL:** not required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.clearchat (general)
+* admintools.cc (general, short)
+
+**Alias(es):** /cc
+
+**Description:** With this command you can clear the chat for all online players

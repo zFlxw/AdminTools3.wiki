@@ -173,3 +173,16 @@
 **Alias(es):** /cls
 
 **Description:** With this command you can can clear the console screen.
+
+![alt - /day](https://s19.directupload.net/images/200226/tmyw5j8w.png)
+
+**MySQL:** not required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.day (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can change the time to day

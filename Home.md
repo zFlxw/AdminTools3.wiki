@@ -8,7 +8,7 @@ In this Wiki you'll find:
 * and more
 
 Quick Links:
-COMMANDS & PERMISSIONS · TROUBLESHOOTING · TUTORIALS · OTHER THINGS
+[COMMANDS & PERMISSIONS](https://github.com/zFlxw/AdminTools3/wiki/Commands) · [TROUBLESHOOTING](https://github.com/zFlxw/AdminTools3/wiki/Troubleshooting) · [TUTORIALS](https://github.com/zFlxw/AdminTools3/wiki/Tutorials) · OTHER THINGS
 
 
  

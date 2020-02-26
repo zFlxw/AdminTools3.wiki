@@ -105,3 +105,16 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can hide your name in chat and in the admin inventory
+
+![alt - /checkban](https://s19.directupload.net/images/200226/c27z3ri6.png)
+
+**MySQL:** required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.checkban (general)
+
+**Alias(es):** /cb
+
+**Description:** With this command you can see all banned players (with no argument after command) or check if a player is banned and get (if so) information about the ban.

@@ -65,3 +65,30 @@
 **Alias(es):** /bc
 
 **Description:** With this command you can broadcast a message to all online players.
+
+![alt - /bypass](https://s19.directupload.net/images/200226/rrqsaayf.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.bypass.* (all bypasses permission)
+* admintools.bypass.all (/bypass all permission)
+* admintools.bypass.gm (bypass gamemode)
+* admintools.bypass.fly (bypass fly)
+* admintools.bypass.god (bypass godmode)
+* admintools.bypass.lockchat (bypass lockchat)
+* admintools.bypass.vanish (bypass vanish)
+* admintools.bypass.invsee (bypass invsee)
+* admintools.bypass.kill (bypass kill)
+* admintools.bypass.censor (bypass censor)
+* admintools.bypass.freeze (bypass freeze)
+* admintools.bypass.speed (bypass speed)
+* admintools.bypass.heal (bypass heal)
+* admintools.bypass.feed (bypass feed)
+* admintools.bypass.list (show bypass list)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can bypass commands with that other players can change something on you.

@@ -186,3 +186,21 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can change the time to day
+
+![alt - /enderchest](https://s19.directupload.net/images/200226/ebnsbkc4.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.enderchest (general)
+* admintools.ec (general, short)
+* admintools.ec.other (other, short)
+* admintools.enderchest.other (other)
+* admintools.ec.* (all, short)
+* admintools.enderchest.* (all)
+
+**Alias(es):** /ec
+
+**Description:** With this command you can open your enderchest or the player of another player

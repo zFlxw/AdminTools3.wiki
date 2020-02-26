@@ -145,3 +145,18 @@
 **Alias(es):** /cc
 
 **Description:** With this command you can clear the chat for all online players
+
+![alt - /clearentities](https://s19.directupload.net/images/200226/8sc7kxrz.png)
+
+**MySQL:** not required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.clearentities.current (current world)
+* admintools.clearentities.allworlds (all worlds)
+* admintools.clearentities.* (all)
+
+**Alias(es):** /cc
+
+**Description:** With this command you can clear all enemies in your world or in all worlds

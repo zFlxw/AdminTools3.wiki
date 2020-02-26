@@ -160,3 +160,16 @@
 **Alias(es):** /cc
 
 **Description:** With this command you can clear all enemies in your world or in all worlds
+
+![alt - /clearscreen](https://s19.directupload.net/images/200226/zwaa6vwi.png)
+
+**MySQL:** not required
+
+**Executable by:** Console
+
+**Permission(s):**
+* admintools.cls (general)
+
+**Alias(es):** /cls
+
+**Description:** With this command you can can clear the console screen.

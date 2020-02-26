@@ -1,7 +1,5 @@
 ![alt - /adminchat](https://s19.directupload.net/images/200226/qtqgurkm.png)
 
-**Argument(s):** [none]
-
 **MySQL:** not required
 
 **Executable by:** Player
@@ -20,8 +18,6 @@
 
 ![alt - /admintools](https://s19.directupload.net/images/200226/ynujd762.png)
 
-**Argument(s):** (help/version)
-
 **MySQL:** not required
 
 **Executable by:** Player
@@ -37,3 +33,17 @@
 
 **Description:** Command for the Admin Inventory, installed plugin version and for contact.
 
+
+![alt - /ban](https://s19.directupload.net/images/200226/6pif3zzk.png)
+
+**MySQL:** required
+
+**Executable by:** Player, Console
+
+****Permission(s):****
+* admintools.ban (general)
+* admintools.ban.priority (antiban permission)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can ban players from the server. If you have the permission ban.priority you cannot get banned. **ATTENTION:** Offline players can be banned as long they aren’t operators!

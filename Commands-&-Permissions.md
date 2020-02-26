@@ -20,3 +20,21 @@
 
 **Description:** With this command you can send a message to all online users who have the notification permission to get help.
 
+[asdasdasd]
+**Argument(s):** (help/version)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.tools (general)
+* admintools.tools.atgui (inventory)
+* admintools.tools.help (help)
+* admintools.tools.version (version)
+* admintools.tools.*  (all)
+
+**Alias(es):** /at
+
+**Description:** Command for the Admin Inventory, installed plugin version and for contact.
+

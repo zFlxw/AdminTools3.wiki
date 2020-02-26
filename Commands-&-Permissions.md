@@ -2,7 +2,7 @@
 # Commands & Permissions
 ***
 
-![alt - /adminchat](https://s19.directupload.net/images/200226/3ned8gxu.png)
+![alt - /adminchat](https://s19.directupload.net/images/200226/qtqgurkm.png)
 
 **Argument(s):** [none]
 
@@ -20,7 +20,10 @@
 
 **Description:** With this command you can send a message to all online users who have the notification permission to get help.
 
-[asdasdasd]
+
+
+![alt - /admintools](https://s19.directupload.net/images/200226/zizuq694.png)
+
 **Argument(s):** (help/version)
 
 **MySQL:** not required

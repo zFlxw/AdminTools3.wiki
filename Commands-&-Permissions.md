@@ -92,3 +92,16 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can bypass commands with that other players can change something on you.
+
+![alt - /censor](https://s19.directupload.net/images/200226/6vy2zpnz.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.censor (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can hide your name in chat and in the admin inventory

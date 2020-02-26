@@ -3,8 +3,7 @@
 ***
 
 
-(/adminchat)
-
+![Alt - /adminchat ](https://s19.directupload.net/images/200226/mh2zfgli.png)
 Argument(s): <none>
 MySQL: not required
 Executable by: Player

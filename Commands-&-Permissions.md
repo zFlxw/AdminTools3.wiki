@@ -3,6 +3,7 @@
 ***
 
 (/adminchat)
+
 Argument(s): <none>
 MySQL: not required
 Executable by: Player

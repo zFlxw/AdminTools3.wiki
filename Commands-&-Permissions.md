@@ -217,3 +217,16 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can feed you or another player
+
+![alt - /fly](https://s19.directupload.net/images/200227/mh58h6kg.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.fly(general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can toggle your flymode or the flymode of another player

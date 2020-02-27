@@ -283,3 +283,16 @@
 **Alias(es):** [god]
 
 **Description:** With this command you can set yourself in godmode (be invincible)
+
+![alt - /heal](https://s19.directupload.net/images/200227/ewsyqfbm.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.heal (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can heal yourself or another player. You can use “*” as <player> to heal all online players

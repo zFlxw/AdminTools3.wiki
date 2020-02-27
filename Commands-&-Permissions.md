@@ -322,3 +322,17 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can kick other players from the server. You can use “*” as <player> to kick all online players
+
+![alt - /lockchat](https://s19.directupload.net/images/200227/qagvv9cs.png)
+
+**MySQL:** not required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.lockchat (general)
+* admintools.lc (general, short)
+
+**Alias(es):** [lc]
+
+**Description:** With this command you can lock the chat for all players, except for those who are bypassing lockchat

@@ -309,3 +309,16 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can watch into the inventories of other players
+
+![alt - /kick](https://s19.directupload.net/images/200227/6k3ktacz.png)
+
+**MySQL:** not required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.kick(general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can kick other players from the server. You can use “*” as <player> to kick all online players

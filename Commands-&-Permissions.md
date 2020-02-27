@@ -269,3 +269,17 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can start a simple giveaway for all online players
+
+![alt - /godmode](https://s19.directupload.net/images/200227/6txpu4zd.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.godmode (general)
+* admintools.god (general, short)
+
+**Alias(es):** [god]
+
+**Description:** With this command you can set yourself in godmode (be invincible)

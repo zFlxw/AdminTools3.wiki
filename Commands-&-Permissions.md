@@ -256,3 +256,16 @@
 **Alias(es):** /gamemode
 
 **Description:** With this command you can change the gamemode of yourself or another player
+
+![alt - /giveaway](https://s19.directupload.net/images/200227/rnksm8ol.png)
+
+**MySQL:** not required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.giveaway (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can start a simple giveaway for all online players

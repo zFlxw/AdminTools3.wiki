@@ -243,3 +243,16 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can freeze other players.
+
+![alt - /gm](https://s19.directupload.net/images/200227/8mdj466c.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.gm (general)
+
+**Alias(es):** /gamemode
+
+**Description:** With this command you can change the gamemode of yourself or another player

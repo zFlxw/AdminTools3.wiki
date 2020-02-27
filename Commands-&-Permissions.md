@@ -230,3 +230,16 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can toggle your flymode or the flymode of another player
+
+![alt - /freeze](https://s19.directupload.net/images/200227/azuarpry.png)
+
+**MySQL:** not required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.freeze (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can freeze other players.

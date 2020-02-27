@@ -204,3 +204,16 @@
 **Alias(es):** /ec
 
 **Description:** With this command you can open your enderchest or the player of another player
+
+![alt - /feed](https://s19.directupload.net/images/200227/gxuuuzd3.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.feed (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can feed you or another player

@@ -296,3 +296,16 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can heal yourself or another player. You can use “*” as <player> to heal all online players
+
+![alt - /invsee](https://s19.directupload.net/images/200227/px9wzoto.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.invsee (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can watch into the inventories of other players

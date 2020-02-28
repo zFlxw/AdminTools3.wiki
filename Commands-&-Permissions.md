@@ -363,3 +363,30 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can set the time to night for all players
+
+![alt - /ping](https://s19.directupload.net/images/200228/fkr3z65c.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.ping (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can see your ping (connection) to the server
+
+![alt - /playerinfo](https://s19.directupload.net/images/200228/67iocpea.png)
+
+**MySQL:** (not) required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.playerinfo (general)
+* admintools.playerinfo.ip (ip)
+
+**Alias(es):** /checkplayer, /pi, /cp
+
+**Description:** With this command you can see general information about a player. You can only see the IP of the player, when you have the ip permission.

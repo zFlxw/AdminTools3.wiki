@@ -336,3 +336,30 @@
 **Alias(es):** [lc]
 
 **Description:** With this command you can lock the chat for all players, except for those who are bypassing lockchat
+
+![alt - /mute](https://s19.directupload.net/images/200228/n76miy65.png)
+
+**MySQL:** required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.mute (general)
+* admintools.mute.priority (bypass)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can mute players, except for those who have the bypass permission.
+
+![alt - /night](https://s19.directupload.net/images/200228/jlijyqbd.png)
+
+**MySQL:** not required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.night (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can set the time to night for all players

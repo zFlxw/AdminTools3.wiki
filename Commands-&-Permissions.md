@@ -514,6 +514,19 @@
 
 **Description:** With this command you can mute players temporary on the server. Users with the anitmute permission (same as normal mute) cannot get muted.
 
+![alt - /togglemsg](https://s19.directupload.net/images/200228/egbn3627.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.togglemsg (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can enable or disable the option to receive private messages.
+
 ![alt - /tpa](https://s19.directupload.net/images/200228/lerxp3z3.png)
 
 **MySQL:** not required

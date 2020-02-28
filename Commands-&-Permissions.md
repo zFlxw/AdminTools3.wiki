@@ -618,6 +618,19 @@
 
 **Description:** With this command you can unmute a muted player on the server.
 
+![alt - /vanish](https://s19.directupload.net/images/200228/kry892l7.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.vanish (general)
+
+**Alias(es):** /v
+
+**Description:** With this command you can enable / disable the vanish mode (invisibility mode) for you
+
 ![alt - /viewarmor](https://s19.directupload.net/images/200228/hkldi766.png)
 
 **MySQL:** not required

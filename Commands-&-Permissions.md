@@ -435,7 +435,7 @@
 
 **Description:** With this command you can rename the item that is currently in your main hand.
 
-![alt - /sign](https://s19.directupload.net/images/200228/4probvjx.png)
+![alt - /sign](https://s19.directupload.net/images/200228/vhubjrt9.png)
 
 **MySQL:** not required
 

@@ -482,3 +482,42 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can mute players temporary on the server. Users with the anitmute permission (same as normal mute) cannot get muted.
+
+![alt - /tpa](https://s19.directupload.net/images/200228/lerxp3z3.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.tpa (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can send a teleportation request to an online player.
+
+![alt - /tpaccept](https://s19.directupload.net/images/200228/4xx7lmjb.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.tpaccept (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can accept teleportation requests from another players
+
+![alt - /tpall](https://s19.directupload.net/images/200228/xq3v2gub.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.tpall (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can teleport all online players to you.

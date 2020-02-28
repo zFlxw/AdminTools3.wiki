@@ -547,3 +547,57 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can teleport a specific player to you
+
+![alt - /unban](https://s19.directupload.net/images/200228/6cxwz7hz.png)
+
+**MySQL:** required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.unban (general)
+
+**Alias(es):** [none]
+
+**description:** With this command you can unban a banned player from the server.
+
+![alt - /unmute](https://s19.directupload.net/images/200228/mpj7h3ww.png)
+
+**MySQL:** required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.unmute(general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can unmute a muted player on the server.
+
+![alt - /viewarmor](https://s19.directupload.net/images/200228/hkldi766.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.viewarmor (general)
+* admintools.armor (general, short)
+
+**Alias(es):** /va
+
+**Description:** With this command you can watch the armor of a player
+
+![alt - /workbench](https://s19.directupload.net/images/200228/gsc3u7d8.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.workbench (general)
+* admintools.wb (general, short)
+
+**Alias(es):** /craftingtable /crafting
+
+**Description:** With this command you can open a crafting table overlay for your or a specific playe

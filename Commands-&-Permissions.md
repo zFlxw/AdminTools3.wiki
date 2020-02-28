@@ -456,3 +456,29 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can change your speed multiplier or the speed multiplier of other players.
+
+![alt - /tempban](https://s19.directupload.net/images/200228/spmcpnpz.png)
+
+**MySQL:** required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.tempban (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can ban players temporary from the server. Users with the anitban permission (same as normal ban) cannot get banned.
+
+![alt - /tempmute](https://s19.directupload.net/images/200228/5ukpvply.png)
+
+**MySQL:** required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.tempmute (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can mute players temporary on the server. Users with the anitmute permission (same as normal mute) cannot get muted.

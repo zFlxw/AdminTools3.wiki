@@ -415,4 +415,44 @@
 
 **Alias(es):** [none]
 
-**Description:** With this command you can sign (add a lore to) the item that is currently in your main hand. 
+**Description:** With this command you can sign (add a lore to) the item that is currently in your main hand.
+
+![alt - /skull](https://s19.directupload.net/images/200228/4twdhhvk.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.skull (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can give you the skull of a player.
+
+![alt - /socialspy](https://s19.directupload.net/images/200228/k7iy5ptv.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.socialspy (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can see all private messages (msg’s) that players are sending.
+
+![alt - /speed](https://s19.directupload.net/images/200228/z25fq27x.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.speed (general)
+* admintools.speed.other (other)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can change your speed multiplier or the speed multiplier of other players.

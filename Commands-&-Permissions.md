@@ -521,3 +521,29 @@
 **Alias(es):** [none]
 
 **Description:** With this command you can teleport all online players to you.
+
+![alt - /tpdeny](https://s19.directupload.net/images/200228/biepy8hq.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.tpdeny (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can decline teleportation requests from another players
+
+![alt - /tphere](https://s19.directupload.net/images/200228/xgk5z9zs.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.tphere (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can teleport a specific player to you

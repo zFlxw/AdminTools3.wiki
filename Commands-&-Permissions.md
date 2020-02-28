@@ -390,3 +390,29 @@
 **Alias(es):** /checkplayer, /pi, /cp
 
 **Description:** With this command you can see general information about a player. You can only see the IP of the player, when you have the ip permission.
+
+![alt - /rename](https://s19.directupload.net/images/200228/m92vlbm5.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.rename (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can rename the item that is currently in your main hand.
+
+![alt - /sign](https://s19.directupload.net/images/200228/4probvjx.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.sign (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can sign (add a lore to) the item that is currently in your main hand. 

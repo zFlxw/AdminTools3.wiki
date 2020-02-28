@@ -280,7 +280,7 @@
 * admintools.godmode (general)
 * admintools.god (general, short)
 
-**Alias(es):** [god]
+**Alias(es):** /god
 
 **Description:** With this command you can set yourself in godmode (be invincible)
 
@@ -333,9 +333,40 @@
 * admintools.lockchat (general)
 * admintools.lc (general, short)
 
-**Alias(es):** [lc]
+**Alias(es):** /lc
 
 **Description:** With this command you can lock the chat for all players, except for those who are bypassing lockchat
+
+![alt - /maintenance](https://s19.directupload.net/images/200228/ao8ldy7h.png)
+
+**MySQL:** not required
+
+**Executable by:** Player, Console
+
+**Permission(s):**
+* admintools.maintenance.on (enable)
+* admintools.maintenance.off (disable)
+* admintools.maintenance.status (current status)
+* admintools.maintenance.addplayer (add player)
+* admintools.maintenance.removeplayer (remove player)
+* admintools.maintenance.* (all)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can manage the maintenance module of the admintools plugin
+
+![alt - /msg](https://s19.directupload.net/images/200228/y967y8pq.png)
+
+**MySQL:** not required
+
+**Executable by:** Player
+
+**Permission(s):**
+* admintools.msg (general)
+
+**Alias(es):** [none]
+
+**Description:** With this command you can send a private message to another online user
 
 ![alt - /mute](https://s19.directupload.net/images/200228/n76miy65.png)
 

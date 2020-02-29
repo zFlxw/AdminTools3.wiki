@@ -2,13 +2,10 @@
 # AdminTools Wiki
 ***
 In this Wiki you'll find:
-* Commands & Permissions
-* Troubleshooting
-* Tutorials
-* and more
+* `[Commands & Permissions](https://github.com/zFlxw/AdminTools3/wiki/Commands-&-Permissions)`
+* `[Troubleshooting](https://github.com/zFlxw/AdminTools3/wiki/Troubleshooting)`
+* `[Tutorials](https://github.com/zFlxw/AdminTools3/wiki/Tutorials)`
 
-Quick Links:
-[COMMANDS & PERMISSIONS](https://github.com/zFlxw/AdminTools3/wiki/Commands-&-Permissions) · [TROUBLESHOOTING](https://github.com/zFlxw/AdminTools3/wiki/Troubleshooting) · [TUTORIALS](https://github.com/zFlxw/AdminTools3/wiki/Tutorials) · OTHER THINGS
 
 
  

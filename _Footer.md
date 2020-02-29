@@ -1,1 +1,1 @@
-### Discord: Flxw#7928
+### Discord: Flxw#7928 | [SpigotMC Conversation](https://www.spigotmc.org/conversations/add) | [Open Issue Case](https://github.com/zFlxw/AdminTools3/issues/new)

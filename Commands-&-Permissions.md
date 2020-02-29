@@ -657,4 +657,4 @@
 
 **Alias(es):** /craftingtable /crafting
 
-**Description:** With this command you can open a crafting table overlay for your or a specific playe
+**Description:** With this command you can open a crafting table overlay for your or a specific player

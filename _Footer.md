@@ -1,1 +1,1 @@
-[Discord](https://discord.gg/4rgxuS9)
+Discord: Flxw#7928

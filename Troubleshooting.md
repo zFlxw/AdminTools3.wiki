@@ -14,5 +14,5 @@
 
 ***
 
-## If you have any errors to add here, feel free the open an [issue case](https://github.com/zFlxw/AdminTools3/issues/new)
+## _If you have any errors to add here, feel free the open an [issue case](https://github.com/zFlxw/AdminTools3/issues/new)_
 
